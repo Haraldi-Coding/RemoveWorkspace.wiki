@@ -16,4 +16,6 @@ How to use:
 You will get the redacted version named "Clinical_Assessment_report_part_I redacted.docx"
 * If you would like to name also the destination file, do the call with two parameters, the source file and the destination file. (Please make sure that the destination file does not exist.)
 
+Details of how it works are explained here: [20190109 CTFG Proposal Assessment Report](https://github.com/Haraldi-Coding/RemoveWorkspace/blob/master/RemoveWorkspace/PDFs/20190109%20CTFG%20Proposal%20Assessment%20Report.pdf)
+
 Have fun!
